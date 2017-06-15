@@ -1,5 +1,4 @@
-# EasyRest
-
+![](https://github.com/lucasmpaim/EasyRest/blob/master/Images/logo.png)
 ## Motivation
 After reviewing many REST clients for iOS , we realize that all are very verbose , which is unnecessary. This library was born from the need to simplify the communication between client and server.
 
