@@ -1,0 +1,1 @@
+The EasyRest is maintained by the Guizion Labs Team. 
