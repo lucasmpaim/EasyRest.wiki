@@ -4,7 +4,7 @@
 First you need to add the following to your ```Podfile```
 
 ```Ruby
-pod 'EasyRest/LoggerBeaver', :git => 'https://github.com/lucasmpaim/EasyRest.git'
+pod 'EasyRest/LoggerBeaver'
 ```
 The next step is tell to EasyRest what Logger class you prefer use, you can set it globally like this:
 
