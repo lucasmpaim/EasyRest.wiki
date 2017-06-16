@@ -42,21 +42,3 @@ For configure the Log level for your service, you need to override the ```logger
 ```swift
 override var loggerLevel: Logger.LogLevel { return .none }
 ```
-
-### Configure SwiftyBeaver
-
-You can configure the SwiftyBeaver for application, the proprieties supported is:
-
-```swift
-Logger.logInIDE = true
-Logger.logToFile = false
-Logger.logToCloud = false
-Logger.appId = nil
-Logger.appSecret = nil
-Logger.encryptationKey = nil
-Logger.swiftyBeaverFormat = "$C$DHH:mm:ss$d $T $N.$F():$l $L: $M$c"
-Logger.log = SwiftyBeaver.self // Access to SwiftyBeaver log
-```
-
-#### Observation
-If you enable the AppCode the SwiftyBeaver is not used.
