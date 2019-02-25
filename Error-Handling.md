@@ -33,18 +33,7 @@ extension RestError {
     }
     
     func serverError() -> (title: String, message: String) {
-        
-        do {
-            if let node = try rawResponseData?.makeNode() {
-                let instance = try ServerError(node: node)
-                return ("MyApplication", instance.error ?? "Ops...An error has occurred")
-            }
-            return ("MyApplication", "")
-        } catch let error {
-            print(error)
-        }
-        
-        return ("MyApplication", "Ops...An error has occurred")
+     // Manual handler
     }
 }
 ```
