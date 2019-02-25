@@ -9,7 +9,6 @@ You can create the model's normally, but you need to be conform Swift 4 `Codable
 
 ```swift
 import EasyRest
-import Genome
 
 class User : Codable {
     
