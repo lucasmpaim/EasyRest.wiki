@@ -15,7 +15,7 @@ class DefaultOAuth2Interceptor : AuthenticatorInterceptor {
         return BandOAuth2Authenticator()
     }
     
-    func requestInterceptor<T: NodeInitializable>(_ api: API<T>) {
+    func requestInterceptor<T: Codable>(_ api: API<T>) {
         if api.path.url!.absoluteString.range(of: DefaultOAuth2Authenticator().getTokenEndPoint()) != nil {
             api.queryParams!["client_id"] = (token as! DefaultOAuth2Authenticator).clientId
             api.queryParams!["client_secret"] = (token as! DefaultOAuth2Authenticator).clientSecret
@@ -26,7 +26,7 @@ class DefaultOAuth2Interceptor : AuthenticatorInterceptor {
         }
     }
     
-    func responseInterceptor<T: NodeInitializable>(_ api: API<T>, response: DataResponse<Any>) {
+    func responseInterceptor<T: Codable>(_ api: API<T>, response: DataResponse<Any>) {
         
     }
     
