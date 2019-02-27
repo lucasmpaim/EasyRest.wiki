@@ -10,7 +10,7 @@ You can create the model's normally, but you need to be conform Swift 4 `Codable
 ```swift
 import EasyRest
 
-class User : Codable {
+struct User : Codable {
     
     var id: String?
     var email: String?
@@ -19,4 +19,26 @@ class User : Codable {
 
     ...
 }
+```
+
+### For different keys:
+
+
+```swift
+struct User : Codable {
+    
+    enum CodingKeys: String, CodingKey {
+       case fullName = "full_name"
+       ...
+    }
+
+    var id: String?
+    var email: String?
+    var name: String?
+    var password: String?
+    var fullName :String?
+
+    ...
+}
+
 ```
